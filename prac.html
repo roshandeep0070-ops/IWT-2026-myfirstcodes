@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara Student Portal - Accessible Dashboard</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 20px; line-height: 1.6;">
+
+<a href="#main-content" style="position: absolute; top: -100px; left: 10px; background: #e00; color: #fff; padding: 8px; z-index: 100; text-decoration: none;" onfocus="this.style.top='10px';" onblur="this.style.top='-100px';">
+Skip to Main Content
+</a>
+
+<header role="banner">
+<h1>Chitkara Student Accessible Portal</h1>
+<p>Active Session: <strong>Roshandeep Kaur</strong> (Roll No: 2610990070)</p>
+</header>
+<hr>
+
+<nav role="navigation" aria-label="Primary Student Navigation">
+<ul style="list-style-type: none; padding: 0; display: inline-flex; gap: 20px;">
+<li><a href="#dashboard" aria-label="Go to Dashboard Section">Dashboard</a></li>
+<li><a href="#registration" aria-label="Go to Course Registration Preference Form">Course Registration</a></li>
+</ul>
+</nav>
+<hr>
+
+<main id="main-content" role="main">
+
+<section id="dashboard" aria-labelledby="dashboard-title">
+<h2 id="dashboard-title">Student Profile Summary</h2>
+
+<figure style="margin: 0 0 20px 0;">
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=150&h=150&fit=crop"
+alt="Professional profile portrait of first-year Computer Science student Roshandeep Kaur in a academic setting"
+width="150"
+height="150"
+style="border-radius: 8px; border: 2px solid #ccc;">
+<figcaption style="font-size: 0.9rem; color: #555; margin-top: 5px;">Student Profile Photo: Roshandeep Kaur</figcaption>
+</figure>
+
+<table border="1" cellpadding="8" cellspacing="0" width="80%" summary="Table showing academic courses registered for the current semester along with respective attendance percentages.">
+<thead>
+<tr bgcolor="#f2f2f2">
+<th scope="col">Course Code</th>
+<th scope="col">Registered Course</th>
+<th scope="col">Attendance Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>26CSE0106</td>
+<td>Introduction to Web Technologies</td>
+<td>94% (Satisfactory)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<br>
+
+<section id="registration" aria-labelledby="form-title">
+<h2 id="form-title">Elective Subject Preference Registration</h2>
+<p>Please use this keyboard-accessible form to register your next semester elective preference.</p>
+
+<form action="#" method="POST">
+<fieldset style="border: 2px solid #333; padding: 15px; border-radius: 8px;">
+<legend><strong>Elective Choice & Consent</strong></legend>
+
+<p>
+<label for="student-name">Student Full Name <span style="color:red;" aria-hidden="true">*</span>:</label><br>
+<input type="text" id="student-name" name="studentName" required aria-required="true" placeholder="E.g., Roshandeep Kaur" style="padding: 5px; width: 250px;">
+</p>
+
+<p>
+<label for="elective-choice">Choose Academic Elective <span style="color:red;" aria-hidden="true">*</span>:</label><br>
+<select id="elective-choice" name="electiveChoice" required aria-required="true" style="padding: 5px; width: 260px;">
+<option value="">-- Choose Elective Course --</option>
+<option value="cloud">Cloud Native Computing Architecture</option>
+<option value="ml">Introductory Machine Learning Systems</option>
+<option value="cyber">Cyber Threats and Information Defense</option>
+</select>
+</p>
+
+<p>
+<label for="comments">Additional Support Requirements (Optional):</label><br>
+<textarea id="comments" name="comments" rows="3" cols="50" placeholder="E.g., Require keyboard shortcuts or screen reading aid..." style="padding: 5px;"></textarea>
+</p>
+
+<p>
+<button type="submit" aria-label="Submit Elective Preference Form" style="padding: 10px 15px; background: #333; color: #fff; border: none; border-radius: 4px; cursor: pointer;">Submit Registration Preference</button>
+</p>
+</fieldset>
+</form>
+</section>
+
+</main>
+<hr>
+
+<footer role="contentinfo">
+<p>&copy; 2026 Chitkara University ERP & Student Information Systems. All portal resources are designed to comply with WCAG 2.1 Web Accessibility Guidelines.</p>
+</footer>
+
+</body>
+</html>
